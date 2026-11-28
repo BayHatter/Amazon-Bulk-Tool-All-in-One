@@ -1,7 +1,5 @@
 # Amazon Bulk Tool – All in One
-## Screenshots
 
-![Amazon Bulk Tool Screenshot](https://raw.githubusercontent.com/BayHatter/Amazon-Bulk-Tool-All-in-One/main/Screenshot_2.png)
 **Amazon Shopping & Seller Central Management Extension**
 
 Amazon Bulk Tool – All in One is a powerful browser extension designed to bring Amazon shopping management and Seller Central tools together in one convenient interface.
@@ -128,10 +126,14 @@ Get Amazon Bulk Tool from your browser's official extension store:
 - **Microsoft Edge:** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/amazon-bulk-tool-%E2%80%93-all-in/onegcnjphkkjdkgamikcicoeladogbnk)
 
 ## Screenshots
+![Amazon Bulk Tool Screenshot](https://raw.githubusercontent.com/BayHatter/Amazon-Bulk-Tool-All-in-One/main/Screenshot_1.png)
+![Amazon Bulk Tool Screenshot](https://raw.githubusercontent.com/BayHatter/Amazon-Bulk-Tool-All-in-One/main/Screenshot_2.png)
+![Amazon Bulk Tool Screenshot](https://raw.githubusercontent.com/BayHatter/Amazon-Bulk-Tool-All-in-One/main/Screenshot_3.png)
+![Amazon Bulk Tool Screenshot](https://raw.githubusercontent.com/BayHatter/Amazon-Bulk-Tool-All-in-One/main/Screenshot_4.png)
+![Amazon Bulk Tool Screenshot](https://raw.githubusercontent.com/BayHatter/Amazon-Bulk-Tool-All-in-One/main/Screenshot_5.png)
+![Amazon Bulk Tool Screenshot](https://raw.githubusercontent.com/BayHatter/Amazon-Bulk-Tool-All-in-One/main/Screenshot_6.png)
 
 ### Amazon Bulk Tool – All in One
-https://github.com/BayHatter/ShieldScope/blob/main/Screenshot_1.png
-![Amazon Bulk Tool Screenshot](Screenshot_1.png)
 
 *More screenshots and demonstrations may be added as the project develops.*
 
