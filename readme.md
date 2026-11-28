@@ -122,7 +122,7 @@ Amazon Bulk Tool is being made available for:
 Get Amazon Bulk Tool from your browser's official extension store:
 
 - **Chrome:** Coming Soon
-- **Firefox:** Coming Soon
+- **Firefox:** [Install from Firefox Store](https://addons.mozilla.org/en-GB/firefox/addon/amazon-bulk-tool-all-in-one/)
 - **Microsoft Edge:** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/amazon-bulk-tool-%E2%80%93-all-in/onegcnjphkkjdkgamikcicoeladogbnk)
 
 ## Screenshots
