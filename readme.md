@@ -128,7 +128,7 @@ Get Amazon Bulk Tool from your browser's official extension store:
 ## Screenshots
 
 ### Amazon Bulk Tool – All in One
-
+https://github.com/BayHatter/ShieldScope/blob/main/Screenshot_1.png
 ![Amazon Bulk Tool Screenshot](Screenshot_1.png)
 
 *More screenshots and demonstrations may be added as the project develops.*
