@@ -1,5 +1,7 @@
 # Amazon Bulk Tool – All in One
-![Amazon Bulk Tool Screenshot](Screenshot_2.png
+## Screenshots
+
+![Amazon Bulk Tool Screenshot](https://raw.githubusercontent.com/BayHatter/Amazon-Bulk-Tool-All-in-One/main/Screenshot_2.png)
 **Amazon Shopping & Seller Central Management Extension**
 
 Amazon Bulk Tool – All in One is a powerful browser extension designed to bring Amazon shopping management and Seller Central tools together in one convenient interface.
